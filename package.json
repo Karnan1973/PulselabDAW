@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "pulselab-daw",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Digital Audio Workstation with MIDI sequencing, custom piano roll, multi-track audio recording, virtual synthesizers, and real-time mixer effects.",
+  "author": "PulseLab",
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
@@ -11,7 +13,7 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
     "desktop": "vite build && electron .",
-    "build:win": "vite build && electron-builder --win --publish never"
+    "build:win": "vite build && electron-builder --config electron-builder.json --win --publish never"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

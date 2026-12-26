@@ -5,6 +5,9 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build-win:
     runs-on: windows-latest
@@ -19,15 +22,15 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --no-audit --no-fund --legacy-peer-deps
 
       - name: Install Electron packaging tools
-        run: npm install -D electron electron-builder
+        run: npm install -D --no-audit --no-fund --legacy-peer-deps electron electron-builder
 
       - name: Build PulseLab DAW Windows installer (.exe)
         run: npm run build:win
         env:
-          CSC_IDENTITY_AUTO_DISCOVERY: false
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
 
       - name: Upload Windows .exe artifacts
         uses: actions/upload-artifact@v4

@@ -16,7 +16,7 @@ if errorlevel 1 (
 )
 
 echo [1/3] Installing app dependencies...
-call npm install
+call npm install --no-audit --no-fund --legacy-peer-deps
 if errorlevel 1 (
   echo [ERROR] Failed to install dependencies.
   pause
@@ -25,7 +25,7 @@ if errorlevel 1 (
 
 echo.
 echo [2/3] Installing Electron and electron-builder...
-call npm install -D electron electron-builder
+call npm install -D --no-audit --no-fund --legacy-peer-deps electron electron-builder
 if errorlevel 1 (
   echo [ERROR] Failed to install Electron tools.
   pause
