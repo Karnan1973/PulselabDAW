@@ -66,7 +66,7 @@ let staticServer = null;
 let mainWindow = null;
 
 function resolveAppIcon() {
-  const icoPath = path.join(__dirname, '..', 'build', 'icon.ico');
+  const icoPath = path.join(__dirname, 'icon.ico');
   if (fs.existsSync(icoPath)) return icoPath;
   return path.join(__dirname, '..', 'public', 'pwa-512x512.png');
 }

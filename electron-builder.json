@@ -4,19 +4,17 @@
   "npmRebuild": false,
   "forceCodeSigning": false,
   "directories": {
-    "output": "release",
-    "buildResources": "build"
+    "output": "release"
   },
   "files": [
     "dist/**/*",
     "electron/**/*",
-    "build/icon.ico",
     "public/pwa-512x512.png",
     "!node_modules/**/*"
   ],
   "asar": true,
   "win": {
-    "icon": "build/icon.ico",
+    "icon": "electron/icon.ico",
     "signAndEditExecutable": false,
     "target": [
       { "target": "nsis", "arch": ["x64"] },
@@ -29,8 +27,8 @@
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true,
     "shortcutName": "PulseLab DAW",
-    "installerIcon": "build/icon.ico",
-    "uninstallerIcon": "build/icon.ico",
+    "installerIcon": "electron/icon.ico",
+    "uninstallerIcon": "electron/icon.ico",
     "artifactName": "PulseLab-DAW-Setup-${version}.${ext}"
   },
   "portable": {
