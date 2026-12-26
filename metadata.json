@@ -1,0 +1,6 @@
+{
+  "name": "PulseLab DAW",
+  "description": "Browser-based Digital Audio Workstation with MIDI sequencing, custom piano roll, multi-track audio recording, virtual synthesizers, and a mixer with real-time effects plugins.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
